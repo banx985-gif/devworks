@@ -1167,6 +1167,126 @@
    "h": 230,
    "source": "1530440937c17ccceff449a62f974404ae79b72e"
   },
+  "assets/images/items/dev_item_01.png": {
+   "w": 202,
+   "h": 202,
+   "source": "32ea0c768599fb063651c556dbf9106177e06f5f"
+  },
+  "assets/images/items/dev_item_02.png": {
+   "w": 202,
+   "h": 202,
+   "source": "faf7382292db944a6e73d155f347d043e57724c7"
+  },
+  "assets/images/items/dev_item_03.png": {
+   "w": 202,
+   "h": 202,
+   "source": "f36240e64059fca75b2579511fbd396f4f4072ef"
+  },
+  "assets/images/items/dev_item_04.png": {
+   "w": 202,
+   "h": 202,
+   "source": "9b14f34138bf43fab787c33a412960f649e1f51c"
+  },
+  "assets/images/items/dev_item_05.png": {
+   "w": 202,
+   "h": 202,
+   "source": "400c7852ad0b49fdae8c70d283e39f52edf35dfc"
+  },
+  "assets/images/items/dev_item_06.png": {
+   "w": 202,
+   "h": 202,
+   "source": "391b1d9f428fcb29dee5469f9c9577db2a744ebd"
+  },
+  "assets/images/items/dev_item_07.png": {
+   "w": 202,
+   "h": 202,
+   "source": "271860a4ba1c4ffaebebb12bb3e8caf680249e54"
+  },
+  "assets/images/items/dev_item_08.png": {
+   "w": 202,
+   "h": 202,
+   "source": "d1f4846ab075c1851925e6036eb584fdb019417d"
+  },
+  "assets/images/items/dev_item_09.png": {
+   "w": 202,
+   "h": 202,
+   "source": "d91d209150a4861fcc338c71cda3b859d6764213"
+  },
+  "assets/images/items/dev_item_10.png": {
+   "w": 202,
+   "h": 202,
+   "source": "dd07fcf48cd061e99ec0ebb3da580a4f187dad16"
+  },
+  "assets/images/items/dev_item_11.png": {
+   "w": 202,
+   "h": 202,
+   "source": "7acb39520f2bb5fc15ca61a32521645a35481b4d"
+  },
+  "assets/images/items/dev_item_12.png": {
+   "w": 202,
+   "h": 202,
+   "source": "8889ca04424290e0bd6962637d7d707085d30c5f"
+  },
+  "assets/images/items/dev_item_13.png": {
+   "w": 202,
+   "h": 202,
+   "source": "9451367eae4c7cbd951c050254e1b17549d959b0"
+  },
+  "assets/images/items/dev_item_14.png": {
+   "w": 202,
+   "h": 202,
+   "source": "c46045c7e33803aa1fafdec84f34c4249312838a"
+  },
+  "assets/images/items/dev_item_15.png": {
+   "w": 202,
+   "h": 202,
+   "source": "bdcfa20975927379a644a61704719bd6db4db1c5"
+  },
+  "assets/images/items/dev_item_16.png": {
+   "w": 202,
+   "h": 202,
+   "source": "169afd905e6b91b0a6ef356bb6f313e0892d696f"
+  },
+  "assets/images/items/dev_item_17.png": {
+   "w": 202,
+   "h": 202,
+   "source": "e70642e25269b764e4fd5ef27d34c343863ae750"
+  },
+  "assets/images/items/dev_item_18.png": {
+   "w": 202,
+   "h": 202,
+   "source": "59d07382ac61565daab493b4e61b5e7464f4beb1"
+  },
+  "assets/images/items/dev_item_19.png": {
+   "w": 202,
+   "h": 202,
+   "source": "60400df6a9e6858bb121207999ea0091bff4f79d"
+  },
+  "assets/images/items/dev_item_20.png": {
+   "w": 202,
+   "h": 202,
+   "source": "27407e46ad19c97aeb3580b0c037f720ea91aa9a"
+  },
+  "assets/images/items/dev_item_21.png": {
+   "w": 202,
+   "h": 202,
+   "source": "979b9aff78f35afe6dc616928371c8aecb8b9ae0"
+  },
+  "assets/images/items/dev_item_22.png": {
+   "w": 202,
+   "h": 202,
+   "source": "fd1e2ae505415d6e9cd6705a7cb456f98574c841"
+  },
+  "assets/images/items/dev_item_23.png": {
+   "w": 202,
+   "h": 202,
+   "source": "9ed568b72960fdb39eb2fec7067ac1aa59d2aeb6"
+  },
+  "assets/images/items/dev_item_24.png": {
+   "w": 202,
+   "h": 202,
+   "source": "353eb5d25390b3de65f02bb9f81c763eb6320207"
+  },
   "assets/images/logos/publisher_logo_pub01.png": {
    "w": 160,
    "h": 150,
@@ -1451,6 +1571,16 @@
    "w": 110,
    "h": 150,
    "source": "a4243e6847cf7e074e4e0044f3d27dcd57a3fa39"
+  },
+  "assets/images/rewards/dev_reward_11.png": {
+   "w": 256,
+   "h": 256,
+   "source": "6c2fc9eb9a891094ae1a908a436e473488ca4421"
+  },
+  "assets/images/rewards/dev_reward_12.png": {
+   "w": 256,
+   "h": 256,
+   "source": "e1fa2b94195f7e7cd8ccaee6f330003f7826b1d3"
   },
   "assets/images/shells/studio_shell_upgrade_01.png": {
    "w": 260,
@@ -2113,8 +2243,8 @@
    "source": "88a45224d0c83ed6d64b20ea9f064cb23e25b3ba"
   },
   "assets/images/ui/dev_ui_09.png": {
-   "w": 160,
-   "h": 132,
+   "w": 223,
+   "h": 183,
    "source": "ebfb45d4b5de232c92634aea46d31d80387bc340"
   },
   "assets/images/ui/dev_ui_10.png": {
@@ -2138,8 +2268,8 @@
    "source": "8687e980c7d04974d28dbcd34f612074b26d7cd4"
   },
   "assets/images/ui/dev_ui_14.png": {
-   "w": 160,
-   "h": 122,
+   "w": 237,
+   "h": 181,
    "source": "bc15a467d1e7cb34a766eb993038e70f673ab560"
   },
   "assets/images/ui/dev_ui_15.png": {
@@ -2153,13 +2283,13 @@
    "source": "759df663c76647fba5e8dd739312f6c934d205ae"
   },
   "assets/images/ui/dev_ui_17.png": {
-   "w": 160,
-   "h": 142,
+   "w": 226,
+   "h": 200,
    "source": "77ec31bd2501a5bc37483906abe710dfe41b3555"
   },
   "assets/images/ui/dev_ui_18.png": {
-   "w": 160,
-   "h": 142,
+   "w": 227,
+   "h": 201,
    "source": "79f0edf6d9991702df9c325debba1439525b1bdc"
   },
   "assets/images/ui/dev_ui_19.png": {
@@ -2168,8 +2298,8 @@
    "source": "d6d3a388c2eaf7ba0ea55ca8faa4d1c808a966af"
   },
   "assets/images/ui/dev_ui_20.png": {
-   "w": 160,
-   "h": 146,
+   "w": 221,
+   "h": 202,
    "source": "692e1e06c7059e4ddad47c8a9394c123b30e7acc"
   },
   "assets/images/ui/dev_ui_21.png": {
@@ -2183,8 +2313,8 @@
    "source": "fcc4ac04d5aaae7508cb899213aed3b3c6d3dbdc"
   },
   "assets/images/ui/dev_ui_23.png": {
-   "w": 160,
-   "h": 151,
+   "w": 211,
+   "h": 200,
    "source": "4417142384a682a0acb5c3c93dd991e1ef051104"
   },
   "assets/images/ui/dev_ui_24.png": {
@@ -2208,8 +2338,8 @@
    "source": "d3bcaa5cf2e6a78f708b024e04f63e8edbf21365"
   },
   "assets/images/ui/dev_ui_28.png": {
-   "w": 160,
-   "h": 148,
+   "w": 226,
+   "h": 209,
    "source": "08fa9e103bfe900099191bcc598348d16a4df2ae"
   },
   "assets/images/ui/dev_ui_29.png": {
@@ -2222,6 +2352,16 @@
    "h": 160,
    "source": "ea38003062d0fb17c72750f646cdd7ca5c77dc63"
   },
+  "assets/images/ui/dev_ui_40.png": {
+   "w": 202,
+   "h": 202,
+   "source": "626b87328b9edb06ed01467d5943265a4bd53cc2"
+  },
+  "assets/images/ui/dev_ui_41.png": {
+   "w": 202,
+   "h": 202,
+   "source": "2099837099173cf5edce8be9db577d9b06f531c6"
+  },
   "assets/images/ui/web/dev_ui_stat_audio.png": {
    "w": 64,
    "h": 64,
@@ -2231,6 +2371,11 @@
    "w": 64,
    "h": 64,
    "source": "ba1224202a1974b206832bfcacb827a5652865fe"
+  },
+  "assets/images/ui/ui_tut_finger.png": {
+   "w": 170,
+   "h": 170,
+   "source": "b287387c23efaf7856953537e1df2dee58a57b7b"
   },
   "assets/images/vfx/dev_vfx_01.png": {
    "w": 147,
