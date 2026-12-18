@@ -1862,6 +1862,66 @@
    "shown": 135,
    "source": "ab459d99767e7a0b84ecb5975ab886f12a92281b"
   },
+  "assets/images/props/studio_door.png": {
+   "w": 846,
+   "h": 846,
+   "from": {
+    "w": 1024,
+    "h": 1024
+   },
+   "shown": 423,
+   "source": "fa3cb1130911fa94292b88fd599d5f1efd3bec31"
+  },
+  "assets/images/props/studio_floor_s1.png": {
+   "w": 512,
+   "h": 512,
+   "from": {
+    "w": 1024,
+    "h": 1024
+   },
+   "shown": 256,
+   "source": "38aa651ca05fdc972afea05dba840bff81287e0b"
+  },
+  "assets/images/props/studio_floor_s2.png": {
+   "w": 512,
+   "h": 512,
+   "from": {
+    "w": 1024,
+    "h": 1024
+   },
+   "shown": 256,
+   "source": "94937a62d872e5c73843a4a65f0f171965aa56cc"
+  },
+  "assets/images/props/studio_floor_s3.png": {
+   "w": 512,
+   "h": 512,
+   "from": {
+    "w": 1024,
+    "h": 1024
+   },
+   "shown": 256,
+   "source": "2a803112988ca6f6b49e03508f3471496417c1c4"
+  },
+  "assets/images/props/studio_floor_s4.png": {
+   "w": 512,
+   "h": 512,
+   "from": {
+    "w": 1024,
+    "h": 1024
+   },
+   "shown": 256,
+   "source": "df4f7fbed4d45fbd477d132c311576d9c9e55d09"
+  },
+  "assets/images/props/studio_floor_s5.png": {
+   "w": 512,
+   "h": 512,
+   "from": {
+    "w": 1024,
+    "h": 1024
+   },
+   "shown": 256,
+   "source": "1848a371aecedb0a61d33bbf95ffb664c51a7ae0"
+  },
   "assets/images/brand/studio_logo_banx_gamex.png": {
    "w": 654,
    "h": 640,
@@ -1871,6 +1931,66 @@
    },
    "shown": 327,
    "source": "2f53c33db7b523e06e0c28f09edf47127b8fcbef"
+  },
+  "assets/images/props/studio_wall_s1.png": {
+   "w": 1600,
+   "h": 800,
+   "from": {
+    "w": 2048,
+    "h": 1024
+   },
+   "shown": 800,
+   "source": "8693d510095eacc79de0765267ee987fe593d8b9"
+  },
+  "assets/images/props/studio_wall_s2.png": {
+   "w": 1600,
+   "h": 800,
+   "from": {
+    "w": 2048,
+    "h": 1024
+   },
+   "shown": 800,
+   "source": "3a62525fb244039831416a12fe6213a26379ec8e"
+  },
+  "assets/images/props/studio_wall_s3.png": {
+   "w": 1600,
+   "h": 800,
+   "from": {
+    "w": 2048,
+    "h": 1024
+   },
+   "shown": 800,
+   "source": "8d77d40bbbf46e49d18175d60aa33d5323cda872"
+  },
+  "assets/images/props/studio_wall_s4.png": {
+   "w": 1600,
+   "h": 800,
+   "from": {
+    "w": 2048,
+    "h": 1024
+   },
+   "shown": 800,
+   "source": "2bccd936f00b1ff062857b5feb477d356786744d"
+  },
+  "assets/images/props/studio_wall_s5.png": {
+   "w": 1600,
+   "h": 800,
+   "from": {
+    "w": 2048,
+    "h": 1024
+   },
+   "shown": 800,
+   "source": "7639aa8a5a9c21ad761d9a5cd08be1320a0c29d4"
+  },
+  "assets/images/props/studio_window.png": {
+   "w": 646,
+   "h": 646,
+   "from": {
+    "w": 1024,
+    "h": 1024
+   },
+   "shown": 323,
+   "source": "96df8a701e56365f4c7ce9ba262f73d2a4117e57"
   }
  }
 }

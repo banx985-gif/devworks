@@ -1482,6 +1482,36 @@
    "h": 217,
    "source": "2278248a0e1d9ce6858600ce8f1145fd73199840"
   },
+  "assets/images/props/studio_door.png": {
+   "w": 423,
+   "h": 423,
+   "source": "fa3cb1130911fa94292b88fd599d5f1efd3bec31"
+  },
+  "assets/images/props/studio_floor_s1.png": {
+   "w": 256,
+   "h": 256,
+   "source": "38aa651ca05fdc972afea05dba840bff81287e0b"
+  },
+  "assets/images/props/studio_floor_s2.png": {
+   "w": 256,
+   "h": 256,
+   "source": "94937a62d872e5c73843a4a65f0f171965aa56cc"
+  },
+  "assets/images/props/studio_floor_s3.png": {
+   "w": 256,
+   "h": 256,
+   "source": "2a803112988ca6f6b49e03508f3471496417c1c4"
+  },
+  "assets/images/props/studio_floor_s4.png": {
+   "w": 256,
+   "h": 256,
+   "source": "df4f7fbed4d45fbd477d132c311576d9c9e55d09"
+  },
+  "assets/images/props/studio_floor_s5.png": {
+   "w": 256,
+   "h": 256,
+   "source": "1848a371aecedb0a61d33bbf95ffb664c51a7ae0"
+  },
   "assets/images/props/studio_prop_01.png": {
    "w": 279,
    "h": 237,
@@ -1521,6 +1551,46 @@
    "w": 216,
    "h": 259,
    "source": "4ad5b669d885db9004d7b7f17b7dd6e6392ce133"
+  },
+  "assets/images/props/studio_rug.png": {
+   "w": 512,
+   "h": 512,
+   "source": "de36a299efec16955ecf4393ed655830b41ca2e9"
+  },
+  "assets/images/props/studio_sign_plate.png": {
+   "w": 512,
+   "h": 512,
+   "source": "0296d9889ab949fb53124ba272549bfba7aedf77"
+  },
+  "assets/images/props/studio_wall_s1.png": {
+   "w": 800,
+   "h": 400,
+   "source": "8693d510095eacc79de0765267ee987fe593d8b9"
+  },
+  "assets/images/props/studio_wall_s2.png": {
+   "w": 800,
+   "h": 400,
+   "source": "3a62525fb244039831416a12fe6213a26379ec8e"
+  },
+  "assets/images/props/studio_wall_s3.png": {
+   "w": 800,
+   "h": 400,
+   "source": "8d77d40bbbf46e49d18175d60aa33d5323cda872"
+  },
+  "assets/images/props/studio_wall_s4.png": {
+   "w": 800,
+   "h": 400,
+   "source": "2bccd936f00b1ff062857b5feb477d356786744d"
+  },
+  "assets/images/props/studio_wall_s5.png": {
+   "w": 800,
+   "h": 400,
+   "source": "7639aa8a5a9c21ad761d9a5cd08be1320a0c29d4"
+  },
+  "assets/images/props/studio_window.png": {
+   "w": 323,
+   "h": 323,
+   "source": "96df8a701e56365f4c7ce9ba262f73d2a4117e57"
   },
   "assets/images/rewards/dev_reward_01.png": {
    "w": 160,
@@ -2371,6 +2441,36 @@
    "w": 64,
    "h": 64,
    "source": "ba1224202a1974b206832bfcacb827a5652865fe"
+  },
+  "assets/images/ui/series_level_badge_2.png": {
+   "w": 96,
+   "h": 96,
+   "source": "8585591ba3f186b86e26f083e82f4f7bf8e0e0a2"
+  },
+  "assets/images/ui/series_level_badge_3.png": {
+   "w": 96,
+   "h": 96,
+   "source": "720e37eacb593cca71316ea65b348b51e10f0eb4"
+  },
+  "assets/images/ui/series_level_badge_upgrading.png": {
+   "w": 96,
+   "h": 96,
+   "source": "d855718bc47c0d89ec4e4ae660d81f09b3166569"
+  },
+  "assets/images/ui/series_setup_dice.png": {
+   "w": 96,
+   "h": 96,
+   "source": "29bf99e347a5d795229b737827f92b56f112c5ac"
+  },
+  "assets/images/ui/series_supporter_plaque.png": {
+   "w": 200,
+   "h": 100,
+   "source": "fddfbf37b2350e1faf4df653b09be42188e9af64"
+  },
+  "assets/images/ui/series_ui_menu.png": {
+   "w": 200,
+   "h": 200,
+   "source": "5f237f50ca2b37e28843c87e9aef4968440bda62"
   },
   "assets/images/ui/ui_tut_finger.png": {
    "w": 170,
