@@ -1,0 +1,1 @@
+const SEC=.14;let now=0;export const softClock={still:()=>false,tick(dt){now+=dt}};const nothing=()=>{};export function createSoftSwap(){let last;let at=null;return(ctx,key)=>{if(key!==last){at=last===void 0?null:now;last=key}const p=at===null||softClock.still()?1:(now-at)/SEC;if(p>=1)return nothing;ctx.save();ctx.globalAlpha*=.3+.7*Math.max(0,p);return()=>ctx.restore()}}

@@ -1,0 +1,1 @@
+export function popScale(t,{sec=.2,from=.88}={}){const p=Math.min(1,Math.max(0,t/sec));if(p>=1)return 1;return from+(1-from)*(1+2.7*(p-1)**3+1.7*(p-1)**2)}export function scaleAbout(ctx,r,s,draw){if(s===1)return void draw();const cx=r.x+r.w/2;const cy=r.y+r.h/2;ctx.save();ctx.translate(cx,cy);ctx.scale(s,s);ctx.translate(-cx,-cy);draw();ctx.restore()}
