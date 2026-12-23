@@ -1,1 +1,0 @@
-export function rosterEffect(staff){return key=>{let t=0;const seen=new Set;for(const s of staff.staff){for(const id of s.traits??[]){if(seen.has(id))continue;seen.add(id);const v=staff.traits[id]?.effects?.studio?.[key];if(typeof v==="number")t+=v}}return t}}

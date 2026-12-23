@@ -1,1 +1,0 @@
-const SHEET={dim:.6,inSec:.2};const BOX={inSec:.15,outSec:.12};export const sheetDim=s=>SHEET.dim*(s.active?Math.min(1,s.t/SHEET.inSec):s._gone?1-Math.min(1,s._gone.t/s.leaveSec):0);export const dialogDim=d=>d.active?Math.min(1,d.t/BOX.inSec):d._gone?1-Math.min(1,d._gone.t/BOX.outSec):0;

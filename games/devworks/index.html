@@ -16,16 +16,46 @@
     <link rel="icon" type="image/png" sizes="192x192" href="assets/branding/pwa/icon-192.png" />
     <link rel="apple-touch-icon" href="assets/branding/pwa/apple-touch-icon-180.png" />
     <link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/images/brand/studio_logo_banx_gamex_dark.jpg" as="image" />
+    <script>
+      {
+        let lost = '';
+        let sec = 1;
+        const wait = () => setTimeout(again, sec * 1000);
+        const again = () => {
+          sec = Math.min(15, sec * 2);
+          fetch(lost, { cache: 'reload' }).then((res) => (res.ok ? res.blob() : Promise.reject(res))).then(() => location.reload(), wait);
+        };
+        window.addEventListener('error', ({ target: t }) => {
+          const file = t.tagName === 'SCRIPT' ? t.src : t.rel === 'stylesheet' ? t.href : '';
+          if (lost || !file.startsWith(location.origin)) return;
+          lost = file;
+          document.body?.insertAdjacentHTML('beforeend', '<p class="lost">The connection dropped. Trying again…</p>');
+          wait();
+        }, true);
+      }
+    </script>
     <link rel="stylesheet" href="styles/app.css" />
   </head>
   <body>
+    <p class="soon" aria-hidden="true">Loading…</p>
     <canvas id="game" aria-label="DEVWORKS"></canvas>
-    <script type="module" src="src/main.js"></script>
+    <script type="module" src="app.js"></script>
     <script>
       if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('sw.js').catch((e) => console.warn('service worker not registered', e));
-        });
+        let kept = false;
+        let wait = 15; // (seconds; a gap in the signal just then: again after 30, 60, 120…)
+        const keep = () => {
+          if (kept) return;
+          kept = true;
+          navigator.serviceWorker.register('sw.js').catch((e) => {
+            console.warn('service worker not registered', e);
+            kept = false;
+            setTimeout(keep, (wait *= 2) * 1000);
+          });
+        };
+        window.addEventListener('game:pictures', keep);
+        window.addEventListener('load', () => setTimeout(keep, 45000)); // (whatever happens)
       }
     </script>
   </body>

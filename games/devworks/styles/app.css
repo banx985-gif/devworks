@@ -47,6 +47,30 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
+.soon, 
+.lost { 
+  position: fixed;
+  top: 42%;
+  left: 24px;
+  right: 24px;
+  margin: 0;
+  color: #fff5e2;
+  font: 600 18px/1.4 Nunito, sans-serif;
+  text-align: center;
+}
+.lost {
+  background: #05070a; 
+}
+.soon {
+  opacity: 0;
+  animation: soon 0.4s 1.2s forwards; 
+}
+@keyframes soon {
+  to {
+    opacity: 1;
+  }
+}
+
 #game {
   position: absolute;
   display: block;

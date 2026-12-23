@@ -1,1 +1,0 @@
-export const MASTERY={levels:[3,6,10],bugPctPerLevel:5,outputPerLevel:1,slots:6,feeds:{theme:"story",gameplay:"gameplay",technology:"polish",artDirection:"graphics",feature:"innovation"},feedsById:{TEC05:"innovation",TEC08:"innovation",TEC03:"graphics",TEC04:"graphics",TEC06:"graphics",FEA02:"audienceFit",FEA03:"audienceFit"},toastSec:3};

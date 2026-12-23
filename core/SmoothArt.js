@@ -1,1 +1,0 @@
-export const SMOOTH_ART={on:false,quality:"high"};export function enableSmoothArt({quality="high"}={}){SMOOTH_ART.on=true;SMOOTH_ART.quality=quality}export function smoothContext(ctx,quality=SMOOTH_ART.quality){if(!ctx)return ctx;ctx.imageSmoothingEnabled=true;if("imageSmoothingQuality"in ctx||ctx.imageSmoothingQuality===void 0)ctx.imageSmoothingQuality=quality;return ctx}
